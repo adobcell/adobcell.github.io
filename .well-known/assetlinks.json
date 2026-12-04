@@ -1,1 +1,23 @@
 
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.adobcell.kasir",
+      "sha256_cert_fingerprints": [
+        "AF:30:6B:86:1A:5F:82:E4:CC:C1:48:51:4C:0E:CB:49:91:F0:FA:3D:65:BF:96:2F:02:C6:BE:2D:F4:6A:CD:4F"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.adobcell.kasirnetral",
+      "sha256_cert_fingerprints": [
+        "AF:30:6B:86:1A:5F:82:E4:CC:C1:48:51:4C:0E:CB:49:91:F0:FA:3D:65:BF:96:2F:02:C6:BE:2D:F4:6A:CD:4F"
+      ]
+    }
+  }
+]
